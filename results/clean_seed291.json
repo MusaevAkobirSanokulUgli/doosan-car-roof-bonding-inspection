@@ -1,0 +1,149 @@
+[
+  {
+    "t": 0.6,
+    "event": "home",
+    "arm": "South",
+    "tip": [
+      0.16499501199408695,
+      -1.0400213144543071,
+      2.153969972955294
+    ]
+  },
+  {
+    "t": 0.6,
+    "event": "home",
+    "arm": "North",
+    "tip": [
+      0.1650052395334706,
+      1.0400214020655714,
+      2.1539699729536967
+    ]
+  },
+  {
+    "t": 0.6,
+    "event": "phase",
+    "name": "Locate the body"
+  },
+  {
+    "t": 2.3,
+    "event": "registered",
+    "xy": [
+      0.1600843340833462,
+      -0.00030049313009403167
+    ],
+    "yaw": 0.005856652521021078,
+    "residual_mm": 0.9927285484330677
+  },
+  {
+    "t": 3.95,
+    "event": "phase",
+    "name": "Approach both rails"
+  },
+  {
+    "t": 7.4,
+    "event": "phase",
+    "name": "Apply adhesive"
+  },
+  {
+    "t": 15.95,
+    "event": "valve_path",
+    "lengths_m": [
+      1.4459194958165376,
+      1.4459194198557626
+    ]
+  },
+  {
+    "t": 19.5,
+    "event": "before",
+    "rails": [
+      {
+        "side": -1,
+        "coverage_pct": 100.0,
+        "median_width_mm": 12.515481922093628,
+        "gaps": []
+      },
+      {
+        "side": 1,
+        "coverage_pct": 100.0,
+        "median_width_mm": 14.303407910964147,
+        "gaps": []
+      }
+    ]
+  },
+  {
+    "t": 19.5,
+    "event": "phase",
+    "name": "Inspect both beads"
+  },
+  {
+    "t": 22.0,
+    "event": "after",
+    "rails": [
+      {
+        "side": -1,
+        "coverage_pct": 100.0,
+        "median_width_mm": 14.303407910964147,
+        "gaps": []
+      },
+      {
+        "side": 1,
+        "coverage_pct": 100.0,
+        "median_width_mm": 14.303407910964147,
+        "gaps": []
+      }
+    ]
+  },
+  {
+    "t": 22.0,
+    "event": "phase",
+    "name": "Release the interlock"
+  },
+  {
+    "t": 24.0,
+    "event": "phase",
+    "name": "Install roof panel"
+  },
+  {
+    "t": 35.15,
+    "event": "vacuum_off",
+    "observed": [
+      0.1600843369960785,
+      -0.00030049312044866383,
+      1.8460001945495605
+    ]
+  },
+  {
+    "t": 45.07917,
+    "event": "phase",
+    "name": "Roof seated"
+  },
+  {
+    "t": 48.17917,
+    "event": "COMPLETE",
+    "max_stop_mm": 0.24473141643812898,
+    "coverage": [
+      100.0,
+      100.0
+    ],
+    "gap_mm": 0,
+    "vision_seating_mm": 0.29676130913045096,
+    "physical_seating_mm": 0.018358265115089947,
+    "seated_z": 1.843999981880188,
+    "fit": {
+      "xy": [
+        0.1600843340833462,
+        -0.00030049313009403167
+      ],
+      "yaw": 0.005856652521021078,
+      "residual_mm": 0.9927285484330677
+    },
+    "roof": {
+      "xy": [
+        0.16017419974313146,
+        -0.0005833207061685386
+      ],
+      "yaw": 0.005933767712032293,
+      "residual_mm": 2.0116807218262047
+    }
+  }
+]

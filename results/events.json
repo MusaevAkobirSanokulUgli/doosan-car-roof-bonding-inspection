@@ -1,0 +1,167 @@
+[
+  {
+    "t": 0.6,
+    "event": "home",
+    "arm": "South",
+    "tip": [
+      0.16499501199408695,
+      -1.0400213144543071,
+      2.153969972955294
+    ]
+  },
+  {
+    "t": 0.6,
+    "event": "home",
+    "arm": "North",
+    "tip": [
+      0.1650052395334706,
+      1.0400214020655714,
+      2.1539699729536967
+    ]
+  },
+  {
+    "t": 0.6,
+    "event": "phase",
+    "name": "Locate the body"
+  },
+  {
+    "t": 2.3,
+    "event": "registered",
+    "xy": [
+      0.1623279713711929,
+      -0.001536684070054084
+    ],
+    "yaw": 0.0018483168341293086,
+    "residual_mm": 1.1003862897274024
+  },
+  {
+    "t": 3.95,
+    "event": "phase",
+    "name": "Approach both rails"
+  },
+  {
+    "t": 7.4,
+    "event": "phase",
+    "name": "Apply adhesive"
+  },
+  {
+    "t": 15.95,
+    "event": "valve_path",
+    "lengths_m": [
+      1.3086797231531564,
+      1.4459195699725473
+    ]
+  },
+  {
+    "t": 19.5,
+    "event": "before",
+    "rails": [
+      {
+        "side": -1,
+        "coverage_pct": 90.5367231638418,
+        "median_width_mm": 14.303407910964147,
+        "gaps": [
+          [
+            -0.189,
+            -0.057
+          ]
+        ]
+      },
+      {
+        "side": 1,
+        "coverage_pct": 100.0,
+        "median_width_mm": 14.303407910964147,
+        "gaps": []
+      }
+    ]
+  },
+  {
+    "t": 19.5,
+    "event": "phase",
+    "name": "Inspect both beads"
+  },
+  {
+    "t": 22.0,
+    "event": "phase",
+    "name": "Repair one gap"
+  },
+  {
+    "t": 26.65,
+    "event": "valve_path",
+    "lengths_m": [
+      0.1559812607340027,
+      0.0
+    ]
+  },
+  {
+    "t": 29.5375,
+    "event": "after",
+    "rails": [
+      {
+        "side": -1,
+        "coverage_pct": 100.0,
+        "median_width_mm": 14.303407910964147,
+        "gaps": []
+      },
+      {
+        "side": 1,
+        "coverage_pct": 100.0,
+        "median_width_mm": 14.303407910964147,
+        "gaps": []
+      }
+    ]
+  },
+  {
+    "t": 29.5375,
+    "event": "phase",
+    "name": "Release the interlock"
+  },
+  {
+    "t": 31.5375,
+    "event": "phase",
+    "name": "Install roof panel"
+  },
+  {
+    "t": 42.6875,
+    "event": "vacuum_off",
+    "observed": [
+      0.16232797503471375,
+      -0.001536683994345367,
+      1.8460001945495605
+    ]
+  },
+  {
+    "t": 52.61667,
+    "event": "phase",
+    "name": "Roof seated"
+  },
+  {
+    "t": 55.71667,
+    "event": "COMPLETE",
+    "max_stop_mm": 0.24188498393007032,
+    "coverage": [
+      100.0,
+      100.0
+    ],
+    "gap_mm": 132.0,
+    "vision_seating_mm": 0.03396664612504843,
+    "physical_seating_mm": 0.047967871847618714,
+    "seated_z": 1.843999981880188,
+    "fit": {
+      "xy": [
+        0.1623279713711929,
+        -0.001536684070054084
+      ],
+      "yaw": 0.0018483168341293086,
+      "residual_mm": 1.1003862897274024
+    },
+    "roof": {
+      "xy": [
+        0.1622975106198406,
+        -0.0015216549091980058
+      ],
+      "yaw": 0.0018417798649055577,
+      "residual_mm": 2.3394627936611765
+    }
+  }
+]

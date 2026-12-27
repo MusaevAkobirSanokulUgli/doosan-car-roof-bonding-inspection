@@ -1,0 +1,118 @@
+{
+  "seed": 24,
+  "mode": "blocked",
+  "observed_exception": "Bond line rejected. Roof transfer inhibited.",
+  "completed_usdc": false,
+  "expected_stop_confirmed": true,
+  "events": [
+    {
+      "t": 0.6,
+      "event": "home",
+      "arm": "South",
+      "tip": [
+        0.16499501199408695,
+        -1.0400213144543071,
+        2.153969972955294
+      ]
+    },
+    {
+      "t": 0.6,
+      "event": "home",
+      "arm": "North",
+      "tip": [
+        0.1650052395334706,
+        1.0400214020655714,
+        2.1539699729536967
+      ]
+    },
+    {
+      "t": 0.6,
+      "event": "phase",
+      "name": "Locate the body"
+    },
+    {
+      "t": 2.3,
+      "event": "registered",
+      "xy": [
+        0.162323590508937,
+        -0.0015438994666226447
+      ],
+      "yaw": 0.0018511527822706,
+      "residual_mm": 1.154863482135678
+    },
+    {
+      "t": 3.95,
+      "event": "phase",
+      "name": "Approach both rails"
+    },
+    {
+      "t": 7.4,
+      "event": "phase",
+      "name": "Apply adhesive"
+    },
+    {
+      "t": 15.95,
+      "event": "valve_path",
+      "lengths_m": [
+        1.3086799792346324,
+        1.4459197744578356
+      ]
+    },
+    {
+      "t": 19.5,
+      "event": "before",
+      "rails": [
+        {
+          "side": -1,
+          "coverage_pct": 90.2542372881356,
+          "median_width_mm": 12.515481922093628,
+          "gaps": [
+            [
+              -0.191,
+              -0.055
+            ]
+          ]
+        },
+        {
+          "side": 1,
+          "coverage_pct": 100.0,
+          "median_width_mm": 12.515481922093628,
+          "gaps": []
+        }
+      ]
+    },
+    {
+      "t": 19.5,
+      "event": "phase",
+      "name": "Inspect both beads"
+    },
+    {
+      "t": 22.0,
+      "event": "phase",
+      "name": "Repair one gap"
+    },
+    {
+      "t": 27.66667,
+      "event": "after",
+      "rails": [
+        {
+          "side": -1,
+          "coverage_pct": 90.5367231638418,
+          "median_width_mm": 14.303407910964147,
+          "gaps": [
+            [
+              -0.189,
+              -0.057
+            ]
+          ]
+        },
+        {
+          "side": 1,
+          "coverage_pct": 100.0,
+          "median_width_mm": 14.303407910964147,
+          "gaps": []
+        }
+      ]
+    }
+  ]
+}

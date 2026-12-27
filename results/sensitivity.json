@@ -1,0 +1,74 @@
+[
+  {
+    "rgb_gain": 1,
+    "depth_bias_mm": 0,
+    "camera_x_error_mm": 0,
+    "depth_noise_sigma_mm": 0,
+    "vision_accepted": true,
+    "center_shift_mm": 0.0
+  },
+  {
+    "rgb_gain": 0.7,
+    "depth_bias_mm": 0,
+    "camera_x_error_mm": 0,
+    "depth_noise_sigma_mm": 0,
+    "vision_accepted": true,
+    "center_shift_mm": 0.054
+  },
+  {
+    "rgb_gain": 1.25,
+    "depth_bias_mm": 0,
+    "camera_x_error_mm": 0,
+    "depth_noise_sigma_mm": 0,
+    "vision_accepted": true,
+    "center_shift_mm": 0.045
+  },
+  {
+    "rgb_gain": 1,
+    "depth_bias_mm": 0,
+    "camera_x_error_mm": 0,
+    "depth_noise_sigma_mm": 0.25,
+    "vision_accepted": true,
+    "center_shift_mm": 0.004
+  },
+  {
+    "rgb_gain": 1,
+    "depth_bias_mm": 0,
+    "camera_x_error_mm": 0,
+    "depth_noise_sigma_mm": 1,
+    "vision_accepted": true,
+    "center_shift_mm": 0.017
+  },
+  {
+    "rgb_gain": 1,
+    "depth_bias_mm": 2,
+    "camera_x_error_mm": 0,
+    "depth_noise_sigma_mm": 0,
+    "vision_accepted": true,
+    "center_shift_mm": 0.004
+  },
+  {
+    "rgb_gain": 1,
+    "depth_bias_mm": 5,
+    "camera_x_error_mm": 0,
+    "depth_noise_sigma_mm": 0,
+    "vision_accepted": true,
+    "center_shift_mm": 0.01
+  },
+  {
+    "rgb_gain": 1,
+    "depth_bias_mm": 0,
+    "camera_x_error_mm": 5,
+    "depth_noise_sigma_mm": 0,
+    "vision_accepted": true,
+    "center_shift_mm": 5.0
+  },
+  {
+    "rgb_gain": 1,
+    "depth_bias_mm": 0,
+    "camera_x_error_mm": 35,
+    "depth_noise_sigma_mm": 0,
+    "vision_accepted": false,
+    "reason": "Datum geometry unreliable"
+  }
+]
