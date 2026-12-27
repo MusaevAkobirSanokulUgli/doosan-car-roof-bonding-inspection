@@ -2,9 +2,9 @@
 
 Two Doosan M1013 robots apply adhesive to a car body. A camera inspects the bead, finds a 132 mm gap, one robot repairs only that section, and the roof is installed after re-inspection passes.
 
-[![Demo](media/demo.gif)](videos/Cycle.mp4)
+[![Demo](media/demo.gif)](https://cdn.jsdelivr.net/gh/MusaevAkobirSanokulUgli/doosan-car-roof-bonding-inspection@main/videos/Cycle.mp4)
 
-**[Watch the full video](videos/Cycle.mp4)** · [Isaac Sim window with live sensor panels](videos/IsaacSim_Vision.mp4)
+**[Watch the full video](https://cdn.jsdelivr.net/gh/MusaevAkobirSanokulUgli/doosan-car-roof-bonding-inspection@main/videos/Cycle.mp4)** · [Isaac Sim window with live sensor panels](https://cdn.jsdelivr.net/gh/MusaevAkobirSanokulUgli/doosan-car-roof-bonding-inspection@main/videos/IsaacSim_Vision.mp4)
 
 ![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-4.5-76B900) ![Python](https://img.shields.io/badge/Python-3-3776AB) ![Validation](https://img.shields.io/badge/validation-simulation-555)
 
